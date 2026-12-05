@@ -1,71 +1,55 @@
-# Hi there <img src="https://raw.githubusercontent.com/kdrsrsln/kdrsrsln/master/wave.gif" width="30px">
-My name is Kadir, and I'm a software developer from Turkey. While working as IT Manager, also focusing on software projects. In my github account, you will find my coding style and non-commercial projects.
-<!--
-**kdrsrsln/kdrsrsln** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Kadir Sarıaslan
 
-Here are some ideas to get you started:
+Solo builder and creator. I design, ship, and operate production software end to end — product, application, and infrastructure — usually as a one-person team, with AI support throughout the work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![visitors](https://visitor-badge.glitch.me/badge?page_id=${kdrsrsln}.${kdrsrsln})
-### Way to Contact
-[<img align="left" alt="Kadir | LinkedIn" height="22px" src="./logos/LinkedIn.png" />][linkedin]
-[<img align="left" alt="Kadir | Instagram" height="22px" src="./logos/Instagram.png" />][instagram]
+This page is a public snapshot of recent work. Most product repositories stay private; the live sites and short descriptions below are the intended window into what I build.
 
-<br />
+## Selected work
 
-<p align=center>
-<em>Don't hesitate to get in touch!</em>
-</p>
+### EOS Photo
+A live marketing and booking site for a Toronto and GTA real-estate photography studio: property photography, 3D tours, video, and related listing media.
 
----
-### Languages and Tools:
-[<code>
-<img alt="c sharp" width="26px" src="https://img.icons8.com/color/240/000000/c-sharp-logo.png" />
-</code>](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[<code>
-<img alt="visual studio" width="26px" src="https://img.icons8.com/fluent/240/000000/visual-studio-2019.png" />
-</code>](https://visualstudio.com/)
-[<code>
-<img alt="Jetbrains Resharper" width="26px" src="https://icons.iconarchive.com/icons/papirus-team/papirus-apps/256/resharper-icon.png" />
-</code>](https://www.jetbrains.com/resharper/)
-[<code>
-<img alt="Angular" width="26px" src="https://img.icons8.com/color/48/000000/angularjs.png" />
-</code>](https://angular.io/cli)
-[<code>
-<img alt="NodeJS" width="26px" src="https://img.icons8.com/windows/32/000000/node-js.png" />
-</code>](https://nodejs.org/en/)
-[<code>
-<img alt="MsSql" width="26px" src="https://img.icons8.com/color/48/000000/microsoft-sql-server.png" />
-</code>](https://www.microsoft.com/en-us/sql-server/sql-server-2019)
-[<code>
-<img alt="PostGreSql" width="26px" src="https://img.icons8.com/color/48/000000/postgreesql.png" />
-</code>](https://www.postgresql.org/)
-[<code>
-<img alt="MySql" width="26px" src="https://img.icons8.com/ios-filled/50/000000/mysql-logo.png" />
-</code>](https://www.mysql.com/)
-[<code>
-<img alt="Git" width="26px" src="https://img.icons8.com/color/240/000000/git.png">
-</code>](https://git-scm.com/)
-[<code>
-<img alt="github" width="26px" src="https://img.icons8.com/ios-glyphs/240/000000/github.png">
-</code>](https://github.com/)
+- **Live:** [eosphoto.ca](https://eosphoto.ca)
 
----
-_NOTE: Top languages does not indicate my skill level or something like that, it's a github metric of which languages i have the most code on github.
+### DSP — QR menus and guest services
+A multi-tenant SaaS platform for hotels and venues. Guests open a QR menu and in-stay services; operators manage properties from an isolated admin. Built with tenant isolation at the database layer, invitation-only access, and Turkish/English support. In production on the `dsp.tr` domain.
 
-![Kadir's GitHub stats](https://github-readme-stats.vercel.app/api?username=kdrsrsln&theme=radical&show_icons=true&hide=prs,issues,contribs)
+- **Stack:** TypeScript, Next.js, React, Drizzle ORM, PostgreSQL, Redis, Docker, Turborepo / pnpm
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kdrsrsln&theme=radical)](https://github.com/kdrsrsln/github-readme-stats)
+### Apartera
+A SaaS product for apartment and residential-site management: shared decisions, house rules, resident voting, and a mobile-friendly PWA for managers and residents.
 
---- 
+- **Site:** [apartera.com.tr](https://apartera.com.tr) (public coming-soon page; product in active development)
+- **Stack:** TypeScript, Next.js, React, Tailwind CSS, Drizzle ORM, PostgreSQL, Docker, Turborepo / pnpm
 
-[linkedin]: https://www.linkedin.com/in/kdrsrsln
-[instagram]: https://www.instagram.com/kdrsrsln
+### AltaDX
+A human-led, AI-powered platform for running real work across multiple AI agents: planning, handoff, review, budget limits, and a dashboard for activity, cost, and health. The public site is live; the product is approaching a first production deployment.
+
+- **Site:** [altadx.com](https://altadx.com)
+- **Stack:** TypeScript, Fastify, PostgreSQL, Docker
+
+### Social media manager
+A multi-tenant platform for autonomous social-media operations. A team of AI agents helps with planning, content, evaluation, and publishing, with human review and tenant isolation built in. In active development.
+
+- **Stack:** TypeScript, NestJS, Next.js, PostgreSQL, Redis, Docker
+
+### Personal finance tracker
+A small PWA for tracking personal and business income, expenses, cards, and budgets, with web-push and backup notification channels. Built and operated for a tight private user group.
+
+- **Stack:** TypeScript, Next.js, React, Tailwind CSS, Drizzle ORM, PostgreSQL, Docker
+
+### Mail relay for Microsoft 365
+A self-hosted service that accepts mail from internal apps over SMTP and sends it through Microsoft Graph from a customer-tenant shared mailbox — without an interactive user login or mailbox password. Supporting infrastructure for the products above.
+
+- **Stack:** Python, Docker, Microsoft Graph / MSAL
+
+## How I work
+
+I am a solo builder: I own the product decisions, the code, the deployment, and the day-to-day operations. I use AI support as a force multiplier for design, implementation, and operations, and I also ship products that put AI to work under human control — with review, limits, and isolation rather than unsupervised automation.
+
+## Links
+
+- GitHub: [github.com/kdrsrsln](https://github.com/kdrsrsln)
+- EOS Photo: [eosphoto.ca](https://eosphoto.ca)
+- AltaDX: [altadx.com](https://altadx.com)
+- Apartera: [apartera.com.tr](https://apartera.com.tr)
